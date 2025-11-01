@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header {
+   
+ 
+     align-items: center;
+ justify-content: space-around;
+
+
+ 
+ 
+ }
+ 
+ 
+ header .container {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     color: rgb(7, 7, 7);
+  
+
+     
+ }
+ nav ul {
+     list-style: none;
+     display: flex;
+     align-items: center;
+     padding: 30px;
+     gap: 50px;
+ }
+ 
+ nav ul li a {
+     text-decoration: none;
+     color: black;
+     font-size: 30px;
+   font-size: 25px;
+   
+   
+ 
+ }
+ .btn1
+ {
+    width: 156px;
+height: 41px;
+border-radius: 6px;
+padding-top: 12px;
+padding-right: 24px;
+padding-bottom: 12px;
+padding-left: 24px;
+gap: 10px;
+background-color: black;
+color: white;
+font-size: 15px;
+
+ }
+ .btn2{
+    width: 168px;
+height: 59px;
+margin-top: 25px;
+border-radius: 6px;
+padding-top: 20px;
+padding-right: 40px;
+padding-bottom: 20px;
+padding-left: 40px;
+gap: 10px;
+background-color: #1AAB7B;
+color: white
+;
+border: 1px solid;
+font-size: 16px;
+
+ }
+ .hvap{
+    margin-top: 100px;
+    font-size: 56px;
+  
+ }
+ .hammasi{
+    display: flex;
+
+ }
+ .vidio{
+    margin-top: 180px;
+ }
+ .h6{
+    text-align: center;
+    font-size: 36px;
+    margin-top: 150px;
+    margin-bottom: 50px;
+ }
+ .back{
+    background-color: #E1E7ED;
+ }
+ .card{
+    width: 384px;
+height: 358px;
+border-radius: 6px;
+background-color: #E1E7ED ;
+border: 2px solid grey;
+padding: 50px ;
+margin-left: 50px;
+transition: 1s;
+
+
+
+
+ }
+ .bola{
+    font-size: 20px;
+    padding-top: 10px;
+margin-bottom: 50px;
+    padding-right: 35px;
+    display: block;
+   
+
+
+ }
+ .cr7{
+    font-size: 32px;
+    display: block;
+   
+    margin-top: 15px;
+ 
+   
+ }
+.a{
+font-size: 32px;
+list-style: none;
+text-decoration: none;
+color: black;
+font-weight: 700;
+display: block;
+margin-top: 50px;
+ }
+ .card:hover{
+
+   background: #1AAB7B;
+color: white;
+
+width: 384px;
+height: 358px;
+border-radius: 6px;
+ }
+ .a:hover{
+   color: white;
+ }
+ .fcard{
+   align-items: center;
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 25px
+   ;
+ }
+ .back2{
+   background: #0EB4C1;
+height: 698px;
+
+ }
+ .frm{
+   width: 513px;
+   height: 345px;
+   border-radius: 10px;
+   margin-top: 200px;
+   margin-left: 100px;
+ }
+ .inputs{
+   width: 513px;
+   height: 345px;
+   background-color: white;
+   margin-top: 200px;
+
+ }
+ .heroo{
+   align-items: center;
+   display: flex;
+gap: 50px;
+ }
+ input{
+   width: 460px;
+   height: 40.8px;
+   border-radius: 5px;
+   font-size: 15px;
+   margin-left: 25px;
+   margin-bottom: 5px;
+   margin-top: 20px;
+
+ }
+ .btn9{
+   width: 460px;
+   height: 40.8px;
+   background: #38CC8B;
+border-radius: 5px;
+border: 1px solid #38CC8B
+;
+color: white;
+font-size: 15px;
+margin-left: 25px;
+margin-top: 10px;
+ }
+ footer{
+   align-items: center;
+   
+ }
+ footer .container{
+   display: flex;
+     align-items: center;
+     justify-content: space-between;
+     color: rgb(7, 7, 7);
+ }
+ .li9{
+   font-size: 24px;
+  
+
+ }
+ .rasmchik{
+   margin-right: 900px;
+ }
